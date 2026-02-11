@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.min-vh-100 {
+  min-height: 100vh;
+}
+
+.book-cover {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card, .border { 
+  border: none !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  border-radius: 15px; 
+}
+
+.badge-custom {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
